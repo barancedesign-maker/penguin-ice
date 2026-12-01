@@ -30,3 +30,24 @@ guarantee, not as a "something smells fishy" joke.
 Candidate 1 goes in first so the program runs end to end. It has the setup
 (free ice is used goods) and a turn (guaranteed walrus-free), but "first slide
 is on us" is a soft ending — I want a harder guarantee for the final version.
+
+## Final pick (v2)
+Candidate 4, word for word:
+
+"That free ice? Three seals and a walrus have sat on it, and it shows. Ours is
+glacier-cut, mirror-polished, and shaped for the perfect belly-slide —
+satisfaction guaranteed or your fish back."
+
+Why it beats the others:
+- The setup is a picture, not a claim: three seals and a walrus have sat on
+  the free ice, "and it shows" lands the laugh.
+- The product is specific (glacier-cut, mirror-polished, shaped for a
+  belly-slide) — it sells an upgrade, not just "better ice".
+- The close is a real sales guarantee with the stakes in penguin currency:
+  satisfaction, or your fish back. Candidate 1's "first slide is on us"
+  promised less.
+- 191 of 199 characters: nothing wasted, no run-on.
+
+The program now builds the line from its three beats (hook / product /
+guarantee) and refuses to write anything that is not a single line of
+1–199 characters, so the gate can never receive an invalid entry from it.
